@@ -143,7 +143,7 @@ This repository is updated regularly. Upcoming notebooks follow the Learning Pro
 
 ## Author
 
-**loedex**
+**HusnainAhmad**
 
 [![GitHub](https://img.shields.io/badge/GitHub-loedex-181717?style=for-the-badge&logo=github)](https://github.com/loedex)
 
