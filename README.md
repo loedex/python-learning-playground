@@ -19,7 +19,6 @@
 - [About](#about)
 - [Tech Stack](#tech-stack)
 - [Learning Progress](#learning-progress)
-- [Notebook Overview](#notebook-overview)
 - [Getting Started](#getting-started)
 - [Repository Structure](#repository-structure)
 - [Learning Roadmap](#learning-roadmap)
@@ -52,29 +51,31 @@ The long-term goal is to build a strong foundation in core Python and grow it in
 
 ## Learning Progress
 
-- [x] Variables and data types
-- [x] Operators
-- [x] Strings
-- [ ] Conditional statements
-- [ ] Loops
-- [ ] Lists, tuples, sets, and dictionaries
-- [ ] Functions
-- [ ] Modules and packages
-- [ ] File handling
-- [ ] Error and exception handling
-- [ ] Object-oriented programming
-- [ ] NumPy, Pandas, and Matplotlib
+<div align="center">
 
----
+![Progress](https://img.shields.io/badge/Progress-3_of_12_topics_completed-3776AB?style=for-the-badge)
+![Completed](https://img.shields.io/badge/Completed-3-2ea44f?style=for-the-badge)
+![Up Next](https://img.shields.io/badge/Up_Next-1-f0ad4e?style=for-the-badge)
+![Planned](https://img.shields.io/badge/Planned-8-6c757d?style=for-the-badge)
 
-## Notebook Overview
+</div>
 
-| # | Notebook | Topics Covered |
-|:-:|----------|----------------|
-| 1 | [Variables and Datatypes](./1.%20variables%20and%20datatypes.ipynb) | Variable assignment, reassignment, `int`, `float`, `str`, `bool`, `None` |
-| 2 | [Operators](./2.%20operators.ipynb) | Arithmetic, comparison, logical, and assignment operators |
-| 3 | [Strings](./3.%20strings.ipynb) | String creation, indexing, slicing, and string methods |
-| - | [Demo](./demo.ipynb) | Scratch notebook for quick experiments |
+| # | Topic | Status | What It Covers | Notebook |
+|:-:|-------|:------:|----------------|:--------:|
+| 01 | Variables and Data Types | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Assignment, reassignment, `int`, `float`, `str`, `bool`, `None` | [Open](./1.%20variables%20and%20datatypes.ipynb) |
+| 02 | Operators | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Arithmetic, comparison, logical, and assignment operators | [Open](./2.%20operators.ipynb) |
+| 03 | Strings | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Indexing, slicing, and string methods | [Open](./3.%20strings.ipynb) |
+| 04 | Conditional Statements | ![Up Next](https://img.shields.io/badge/Up_Next-f0ad4e?style=flat-square) | `if`, `elif`, `else`, nested conditions | Coming soon |
+| 05 | Loops | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | `for`, `while`, `break`, `continue` | Coming soon |
+| 06 | Data Structures | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Lists, tuples, sets, dictionaries | Coming soon |
+| 07 | Functions | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Parameters, return values, scope, lambda | Coming soon |
+| 08 | Modules and Packages | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Imports, standard library, `pip` | Coming soon |
+| 09 | File Handling | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Reading and writing files | Coming soon |
+| 10 | Exception Handling | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | `try`, `except`, `finally`, custom errors | Coming soon |
+| 11 | Object-Oriented Programming | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Classes, objects, inheritance | Coming soon |
+| 12 | Data Libraries | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | NumPy, Pandas, Matplotlib | Coming soon |
+
+> `demo.ipynb` is a scratch notebook used for quick experiments.
 
 ---
 
@@ -137,13 +138,13 @@ python-learning-playground/
 
 ## Learning Roadmap
 
-This repository is updated regularly. Upcoming notebooks follow the Learning Progress checklist above, moving from core language fundamentals to object-oriented programming and then to data analysis libraries.
+This repository is updated regularly. Upcoming notebooks follow the Learning Progress table above, moving from core language fundamentals to object-oriented programming and then to data analysis libraries.
 
 ---
 
 ## Author
 
-**HusnainAhmad**
+**Husnain Ahmad**
 
 [![GitHub](https://img.shields.io/badge/GitHub-loedex-181717?style=for-the-badge&logo=github)](https://github.com/loedex)
 
