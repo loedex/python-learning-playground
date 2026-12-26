@@ -53,20 +53,20 @@ The long-term goal is to build a strong foundation in core Python and grow it in
 
 <div align="center">
 
-![Progress](https://img.shields.io/badge/Progress-3_of_12_topics_completed-3776AB?style=for-the-badge)
-![Completed](https://img.shields.io/badge/Completed-3-2ea44f?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-4_of_12_topics_completed-3776AB?style=for-the-badge)
+![Completed](https://img.shields.io/badge/Completed-4-2ea44f?style=for-the-badge)
 ![Up Next](https://img.shields.io/badge/Up_Next-1-f0ad4e?style=for-the-badge)
-![Planned](https://img.shields.io/badge/Planned-8-6c757d?style=for-the-badge)
+![Planned](https://img.shields.io/badge/Planned-7-6c757d?style=for-the-badge)
 
 </div>
 
 | # | Topic | Status | What It Covers | Notebook |
 |:-:|-------|:------:|----------------|:--------:|
-| 01 | Variables and Data Types | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Assignment, reassignment, `int`, `float`, `str`, `bool`, `None` | [Open](./1.%20variables%20and%20datatypes.ipynb) |
-| 02 | Operators | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Arithmetic, comparison, logical, and assignment operators | [Open](./2.%20operators.ipynb) |
-| 03 | Strings | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Indexing, slicing, and string methods | [Open](./3.%20strings.ipynb) |
-| 04 | Conditional Statements | ![Up Next](https://img.shields.io/badge/Up_Next-f0ad4e?style=flat-square) | `if`, `elif`, `else`, nested conditions | Coming soon |
-| 05 | Loops | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | `for`, `while`, `break`, `continue` | Coming soon |
+| 01 | Variables and Data Types | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Assignment, reassignment, `int`, `float`, `str`, `bool`, `None` | [Open](./1_variables%20and%20datatypes.ipynb) |
+| 02 | Operators | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Arithmetic, comparison, logical, and assignment operators | [Open](./2_operators.ipynb) |
+| 03 | Strings | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | Indexing, slicing, and string methods | [Open](./3_strings.ipynb) |
+| 04 | Conditional Statements | ![Completed](https://img.shields.io/badge/Completed-2ea44f?style=flat-square) | `if`, `elif`, `else`, nested conditions, ternary expressions | [Open](./4_conditionals.ipynb) |
+| 05 | Loops | ![Up Next](https://img.shields.io/badge/Up_Next-f0ad4e?style=flat-square) | `for`, `while`, `break`, `continue` | Coming soon |
 | 06 | Data Structures | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Lists, tuples, sets, dictionaries | Coming soon |
 | 07 | Functions | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Parameters, return values, scope, lambda | Coming soon |
 | 08 | Modules and Packages | ![Planned](https://img.shields.io/badge/Planned-6c757d?style=flat-square) | Imports, standard library, `pip` | Coming soon |
@@ -125,9 +125,10 @@ jupyter notebook
 
 ```text
 python-learning-playground/
-├── 1. variables and datatypes.ipynb
-├── 2. operators.ipynb
-├── 3. strings.ipynb
+├── 1_variables and datatypes.ipynb
+├── 2_operators.ipynb
+├── 3_strings.ipynb
+├── 4_conditionals.ipynb
 ├── demo.ipynb
 └── .gitignore
 ```
